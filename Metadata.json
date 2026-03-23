@@ -1,0 +1,25 @@
+{
+  "name": "Goldmint",
+  "symbol": "GOLM",
+  "description": "Goldmint is a P2P crypto token built for speed on the Solana network, paired with USDC for stability.",
+  "image": "https://blush-historical-nightingale-558.mypinata.cloud/ipfs/bafybeih3g3hhxp7i4sxcmeahkwnwkri4wp4nsak2xoztjvwbmd7hlbq2k4/logo.png",
+  "external_url": "https://goldmint.com",
+  "attributes": [
+    {
+      "trait_type": "Network",
+      "value": "Solana"
+    },
+    {
+      "trait_type": "Paired With",
+      "value": "USDC"
+    },
+    {
+      "trait_type": "Token Type",
+      "value": "P2P Payment"
+    },
+    {
+      "trait_type": "Total Supply",
+      "value": "36,000"
+    }
+  ]
+}
